@@ -1,0 +1,54 @@
+name: medicine_reminder
+description: Medicine Reminder App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  easy_localization: ^3.0.8
+  flutter_bloc: ^9.1.1
+  get_it: ^9.2.1
+  cloud_firestore: ^6.6.0
+  firebase_auth: ^6.5.4
+  firebase_core: ^4.11.0
+  http: ^1.6.0
+  shared_preferences: ^2.5.5
+  dartz: ^0.10.1
+  equatable: ^2.0.8
+  flutter_hooks: ^0.21.3+1
+  flutter_screenutil: ^5.9.3
+  shimmer: ^3.0.0
+  logger: ^2.7.0
+  awesome_notifications: ^0.12.0
+  url_launcher: ^6.3.1
+  pdf: ^3.11.3
+  printing: ^5.13.4
+  share_plus: ^10.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/translations/
+
+  fonts:
+    - family: FreeSerif
+      fonts:
+        - asset: assets/fonts/FreeSerif/FreeSerif.ttf
+        - asset: assets/fonts/FreeSerif/FreeSerifBold.ttf
+          weight: 700
+        - asset: assets/fonts/FreeSerif/FreeSerifItalic.ttf
+          style: italic
+        - asset: assets/fonts/FreeSerif/FreeSerifBoldItalic.ttf
+          weight: 700
+          style: italic
